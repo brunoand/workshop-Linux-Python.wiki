@@ -33,3 +33,13 @@ Neste curso nós iremos aprender os seguintes pontos:
 - Pandas
 - Dataframes com Pandas
 - Visualização de dados
+
+## Material de apoio
+
+### Linux
+
+Um [curso](https://www.edx.org/course/introduction-linux-linuxfoundationx-lfs101x-1) gratuito construído pela fundação linux está disponível na plataforma EDX. 
+
+### Python
+
+Os livros [Think Python 2](http://greenteapress.com/wp/think-python-2e/) e [Think Stats 2](http://greenteapress.com/wp/think-stats-2e/) são materiais ótimos para se dominar a linguagem Python e seu poder analítico!!!
