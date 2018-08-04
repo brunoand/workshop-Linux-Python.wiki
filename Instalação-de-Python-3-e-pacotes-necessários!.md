@@ -24,6 +24,6 @@
 
 ![](https://github.com/brunoand/workshop-Linux-Python/blob/master/Wiki/5.png)
 
-### Passo 7 - Baixe o conteúdo do curso copiando e colando o comando git clone https://github.com/brunoand/workshop-Linux-Python.git
+### Passo 7 - Baixe o conteúdo do curso copiando e colando o comando 'git clone https://github.com/brunoand/workshop-Linux-Python.git'
 
 ![](https://github.com/brunoand/workshop-Linux-Python/blob/master/Wiki/6.png)
