@@ -67,4 +67,4 @@ Os alunos tem duas opções, a primeira é já terem o sistema operacional insta
 A partir desse ponto, aguarde até a tela do instalador do Ubuntu aparecer e siga o procedimento de instalação. Depois disso, você já poderá usar o Ubuntu no seu sistema, sem precisar reiniciar.
 
 
-https://www.techtudo.com.br/dicas-e-tutoriais/noticia/2016/04/como-instalar-o-ubuntu-com-o-virtualbox.html
+<i>fonte https://www.techtudo.com.br/dicas-e-tutoriais/noticia/2016/04/como-instalar-o-ubuntu-com-o-virtualbox.html</i>
