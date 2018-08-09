@@ -17,8 +17,9 @@
 - sudo apt-get install python3-pandas
 - sudo apt-get install python3-numpy
 - sudo apt-get install python3-matplotlib
+- sudo apt-get install python3-seaborn
 
-### Passo 5 - Instalar os pacotes de Python usando o gerenciador de pacotes pip (jupyterlab, pandas, numpy, matplotlib, seaborn)
+### Passo 5 - Instalar os pacotes de Python usando o gerenciador de pacotes pip
 
 ![](https://github.com/brunoand/workshop-Linux-Python/blob/master/Wiki/4.png)
 
