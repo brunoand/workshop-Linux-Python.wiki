@@ -12,7 +12,7 @@
 
 ![](https://github.com/brunoand/workshop-Linux-Python/blob/master/Wiki/3.png)
 
-### Repita este procedimento para python3-pip ('sudo apt-get install python3 pip')
+### Repita este procedimento para python3-pip ('sudo apt-get install python3-pip')
 
 ### Passo 5 - Instalar os pacotes de Python usando o gerenciador de pacotes pip (jupyterlab, pandas, numpy, matplotlib, seaborn)
 
