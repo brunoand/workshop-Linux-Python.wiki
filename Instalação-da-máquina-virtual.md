@@ -14,7 +14,7 @@ Os alunos tem duas opções, a primeira é já terem o sistema operacional insta
 ### Passo 1 - Download do Virtual Box e da imagem da ultima versão do Ubuntu
 
 - Virtual Box - https://www.virtualbox.org/wiki/Downloads
-- Ubuntu (Não é necessário fazer donativos!) - https://www.ubuntu.com/download/desktop
+- Ubuntu 32 bits (Não é necessário fazer donativos!) - https://ubuntu.br.uptodown.com/ubuntu/download/526199
 
 ### Passo 2 - Instale o Virtual Box e o execute. Clique no botão 'Novo'.
 
